@@ -1,0 +1,9 @@
+numpy>=1.23
+opencv-python>=4.8
+scipy>=1.10
+open3d>=0.17
+ultralytics>=8.0
+# Optional live camera: pyrealsense2
+# The report describes ALIKE and GTSAM in the research pipeline; this reference
+# implementation uses ORB + PnP as a runnable baseline and does not yet integrate
+# ALIKE, GTSAM pose-graph optimization, or local bundle adjustment.

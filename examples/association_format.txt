@@ -1,0 +1,4 @@
+# TUM RGB-D association format: rgb_timestamp rgb_path depth_timestamp depth_path
+# Paths are relative to this file. Replace with actual files from your dataset.
+# 0.000000 rgb/000000.png 0.000000 depth/000000.png
+# 0.033333 rgb/000001.png 0.033333 depth/000001.png

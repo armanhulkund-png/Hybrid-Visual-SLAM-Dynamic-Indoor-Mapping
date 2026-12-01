@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model weights and large raw data (add intentionally if licensing/storage allows)
+*.pt
+*.pth
+*.onnx
+*.bag
+*.db3
+*.mcap
+
+# Generated artifacts
+*.log
+*.tmp

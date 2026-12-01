@@ -1,0 +1,6 @@
+# Replace these example values with the calibration for your own RGB-D sequence.
+fx: 615.0
+fy: 615.0
+cx: 320.0
+cy: 240.0
+depth_scale: 1000.0

@@ -1,0 +1,10 @@
+# Core Python dependencies named in the project report
+numpy
+opencv-python
+scipy
+open3d
+gtsam
+ultralytics
+# ALIKE is a separate model/repository dependency; install using its official instructions.
+# pyrealsense2 is required only for live Intel RealSense camera capture.
+# ROS tooling is required only if reading/recording ROS bag files.
